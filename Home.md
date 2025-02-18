@@ -4,6 +4,10 @@
 
 Este proyecto es una API REST diseñada para gestionar reservas de hoteles y vuelos, brindando a los clientes la posibilidad de consultar y reservar alojamientos y viajes de manera eficiente y segura.
 
+## Wiki de la aplicación
+
+https://github.com/AlbertoArroyoS/albertoArroyo_pruebatec4/wiki
+
 ---
 
 ## 📌 Descripción General
