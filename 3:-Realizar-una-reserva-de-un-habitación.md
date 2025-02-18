@@ -47,8 +47,9 @@ Se necesita estar autenticado, en caso de no estarlo. 401 No autorizado
 }
 
   ```
-Resultado al añadir una reserva.
+Resultado al añadir una reserva correctamente.
 
+![image](https://github.com/user-attachments/assets/4ac9aa33-e7ea-4894-b644-be193b2df69e)
 
 
 En caso de que la reserva ya exista, para evitar duplicidad, devuelve un 409 Conflict y lo notifica
