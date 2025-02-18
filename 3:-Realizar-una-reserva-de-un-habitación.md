@@ -4,7 +4,8 @@ http://localhost:8080/agency/room-booking/new
 
 Json de prueba:
 
-{
+```json
+  {
   "hotel": {
     "hotelCode": "AR-0002",
     "name": "Atlantis Resort",
@@ -34,8 +35,9 @@ Json de prueba:
       "dni": "23456789C"
     }
   ]
-}
+  }
 
+  ```
 Resultado al añadir una reserva.
 
 
