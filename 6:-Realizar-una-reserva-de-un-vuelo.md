@@ -35,7 +35,10 @@ Se necesita estar autenticado, en caso de no estarlo. 401 No autorizado
 }
 
   ```
-Resultado al añadir una reserva.
+Resultado al añadir una reserva correctamente y nos muestra el precio total de la reserva.
+
+![image](https://github.com/user-attachments/assets/05ff857f-724f-44ce-a3e1-a2906a5fed38)
+
 
 En caso de que la reserva ya exista, para evitar duplicidad, devuelve un 409 Conflict y lo notifica
 
