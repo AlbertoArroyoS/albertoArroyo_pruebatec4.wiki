@@ -1,7 +1,15 @@
 - **Realizar una reserva de un habitación, indicando cantidad de personas, fecha de entrada, fecha de salida y tipo de habitación. Obtener como **respuesta** **el monto total de la reserva realizada****
+
+Método **POST**
+
  ```bash
 http://localhost:8080/agency/room-booking/new
  ```
+
+Se necesita estar autenticado, en caso de no estarlo. 401 No autorizado
+
+![image](https://github.com/user-attachments/assets/ec201808-a251-4322-b2fd-863fe2a2648e)
+
 
 - **Json de prueba:**
 
