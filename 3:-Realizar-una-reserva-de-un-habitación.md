@@ -35,7 +35,7 @@ Json de prueba:
       "dni": "23456789C"
     }
   ]
-  }
+ }
 
   ```
 Resultado al añadir una reserva.
