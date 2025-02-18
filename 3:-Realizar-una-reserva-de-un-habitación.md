@@ -1,5 +1,5 @@
 - **Realizar una reserva de un habitación, indicando cantidad de personas, fecha de entrada, fecha de salida y tipo de habitación. Obtener como **respuesta** **el monto total de la reserva realizada****
-
+ ```bash
 http://localhost:8080/agency/room-booking/new
 
 Json de prueba:
