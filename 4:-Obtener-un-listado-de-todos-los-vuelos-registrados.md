@@ -14,3 +14,8 @@ Muestra el listado de los hoteles disponibles
 
 ![image](https://github.com/user-attachments/assets/46debda3-30eb-4679-a2e8-d017ceeee5c4)
 
+- Si no hay vuelos registrados: Notifica la no existencia mediante una excepción.
+
+![image](https://github.com/user-attachments/assets/709b7e09-b662-4161-89df-dd7c43814827)
+
+
