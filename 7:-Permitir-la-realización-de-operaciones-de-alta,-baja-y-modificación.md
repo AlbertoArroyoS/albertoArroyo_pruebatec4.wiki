@@ -20,6 +20,11 @@ http://localhost:8080/agency/hotels/new
   "dateTo": "2024-03-20"
 }
 ```
+Hotel creado correctamente
+
+![image](https://github.com/user-attachments/assets/ddcb28f9-a4c5-42c3-84b4-c7a54ca52065)
+
+
 Si el hotel ya existe. 409 Conflict
 
 ![image](https://github.com/user-attachments/assets/5827f2b6-edaa-463e-8643-aad009ed2ac0)
@@ -107,6 +112,12 @@ http://localhost:8080/agency/flights/new
   "returnDate": "2024-02-15"
 }
 ```
+
+Vuelo creado correctamente
+
+![image](https://github.com/user-attachments/assets/2465adde-1595-4b15-9535-d12ab31ea485)
+
+
 En caso de no estar autenticado
 
 ![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
