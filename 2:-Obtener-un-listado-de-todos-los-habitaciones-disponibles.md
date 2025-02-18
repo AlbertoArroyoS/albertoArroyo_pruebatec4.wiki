@@ -1,4 +1,7 @@
 - **Obtener un listado de todos los habitaciones disponibles en un determinado rango de fechas y según el destino seleccionado**
+
+Método **GET**
+
 ```
 http://localhost:8080/agency/hotels/rooms?dateFrom=20/02/2024&dateTo=25/02/2024&destination=Barcelona
 ```
