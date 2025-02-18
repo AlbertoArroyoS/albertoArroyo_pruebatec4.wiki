@@ -18,7 +18,7 @@ Cada reserva incluye información clave como el código del hotel o vuelo, las f
 
 ✅ **Gestión eficiente de reservas**: Permitir la consulta y gestión de reservas de vuelos y hoteles.
 ✅ **Operaciones CRUD**: Agregar, listar, modificar y eliminar información de hoteles, vuelos y reservas mediante JPA + Hibernate.
-✅ **Seguridad con autenticación**: Implementar Spring Security con JWT para proteger las operaciones críticas de la API.
+✅ **Seguridad con autenticación**: Implementar Spring Security para proteger las operaciones críticas de la API.
 ✅ **Documentación clara**: Proveer documentación Swagger para facilitar el uso y prueba de la API.
 ✅ **Interfaz clara y accesible**: Aunque la API no cuenta con un frontend integrado, su estructura facilita la integración con cualquier aplicación cliente.
 
