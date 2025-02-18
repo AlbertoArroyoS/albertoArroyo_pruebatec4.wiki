@@ -20,6 +20,10 @@ http://localhost:8080/agency/hotels/new
   "dateTo": "2024-03-20"
 }
 ```
+Si el hotel ya existe. 409 Conflict
+
+![image](https://github.com/user-attachments/assets/5827f2b6-edaa-463e-8643-aad009ed2ac0)
+
 En caso de no estar autenticado
 
 ![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
@@ -87,8 +91,88 @@ Devuelve la lista de los hoteles
 
 
 * **Paths Vuelos:**
-  * **POST: /agency**/flights/new
-  * PUT: /agency/**flights**/edit/{id}
-  * DELETE: /agency/**flights**/delete/{id}
-  * GET: /agency/**flights**/{id} → Vuelo en particular
-  * GET: /agency/**flights →** Todos los vuelos
+
+  * **POST: createFlight
+ ```bash
+http://localhost:8080/agency/flights/new
+ ```
+```json
+{
+  "flightNumber": "BAMI-9999",
+  "origin": "Ciudad Real",
+  "destination": "Miami",
+  "seatType": "Economy",
+  "ratePerPerson": 950.00,
+  "departureDate": "2024-02-10",
+  "returnDate": "2024-02-15"
+}
+```
+En caso de no estar autenticado
+
+![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
+
+Si el vuelo ya existe. 409 Conflict
+
+![image](https://github.com/user-attachments/assets/63087873-0d41-492c-a5c8-d897fe873924)
+
+
+  * PUT: updateFlight
+ ```bash
+http://localhost:8080/agency/flights/edit/{id}
+ ```
+```json
+{
+  "flightNumber": "BAMI-9999",
+  "origin": "Ciudad Real",
+  "destination": "Madrid",
+  "seatType": "Business",
+  "ratePerPerson": 700.00,
+  "departureDate": "2024-02-11",
+  "returnDate": "2024-02-16"
+}
+``` 
+
+En caso de no estar autenticado
+
+![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
+
+Si el id no existe
+
+![image](https://github.com/user-attachments/assets/edb25527-9ebd-47e5-80b7-05d7f0d354d7)
+
+
+  * DELETE: 
+ ```bash
+http://localhost:8080/agency/flights/delete/{id}
+ ```
+En caso de no estar autenticado
+
+![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
+
+Si el id a borrar no existe
+
+![image](https://github.com/user-attachments/assets/c0615770-ad98-4c71-95c9-1d50fdb914f4)
+
+
+  * GET: findFlightById
+ ```bash
+http://localhost:8080/agency/flights/{id}
+ ```
+
+Si lo encuentra status 200 OK
+
+![image](https://github.com/user-attachments/assets/d33052b0-41f9-458c-9226-63d6fcee214e)
+
+Si no encuentra el id 
+
+![image](https://github.com/user-attachments/assets/3c87bbfc-b918-4618-ae8a-350c5c2c0b37)
+
+  * GET: 
+ ```bash
+http://localhost:8080/agency/flights
+ ```
+
+Devuelve la lista de los vuelos
+
+![image](https://github.com/user-attachments/assets/e75b1dc0-f60f-42f6-9ff7-7c24852f2b4c)
+
