@@ -38,7 +38,8 @@ Cada reserva incluye información clave como el código del hotel o vuelo, las f
 
 ### 🔐 Seguridad y Autenticación
 - Acceso seguro con Spring Security.
-- Distinción entre usuarios públicos y empleados autenticados.
+- Distinción entre usuarios públicos y usuarios autenticados.
+Sólo los usuarios autenticados podrán usar los métodos POST, PUT y DELETE
 
 ---
 
