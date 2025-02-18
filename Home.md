@@ -37,9 +37,8 @@ Cada reserva incluye información clave como el código del hotel o vuelo, las f
 - Administración de hoteles para empleados autenticados (CRUD completo).
 
 ### 🔐 Seguridad y Autenticación
-- Acceso seguro con Spring Security y JWT.
+- Acceso seguro con Spring Security.
 - Distinción entre usuarios públicos y empleados autenticados.
 
 ---
 
-📌 Para más detalles sobre el uso de la API, consulta la [[documentación de los endpoints](https://chatgpt.com/g/g-p-67b0b15a748c819184db296cca303271-prueba-t/c/endpoints)](./endpoints).
