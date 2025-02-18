@@ -64,6 +64,9 @@ Si se intenta modificar un id que no existe
  ```bash
 http://localhost:8080/agency/hotels/delete/{id}
  ```
+
+Se ha usado el borrado lógico, en caso de borrado el campo active pasa a false
+
 En caso de no estar autenticado
 
 ![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
@@ -73,6 +76,11 @@ Si se introduce un id que no existe en la base de datos
 ![image](https://github.com/user-attachments/assets/63a02002-4bac-4533-b427-3026b1d5abfb)
 
 ![image](https://github.com/user-attachments/assets/4cd85990-46c2-44cf-992b-b10e1fa2026b)
+
+Si el id que se quiere borrar tiene reservas activas salta la excepción
+
+![image](https://github.com/user-attachments/assets/58a958c8-7799-4e1a-8f71-ca80753e5996)
+
 
   * GET: findHotelById
  ```bash
@@ -156,6 +164,10 @@ Si el id no existe
  ```bash
 http://localhost:8080/agency/flights/delete/{id}
  ```
+
+Se ha usado el borrado lógico, en caso de borrado el campo active pasa a false
+
+
 En caso de no estar autenticado
 
 ![image](https://github.com/user-attachments/assets/4fd25337-cd66-4d28-a0f4-d9d42dad6208)
@@ -163,6 +175,10 @@ En caso de no estar autenticado
 Si el id a borrar no existe
 
 ![image](https://github.com/user-attachments/assets/c0615770-ad98-4c71-95c9-1d50fdb914f4)
+
+Si el id que se quiere borrar tiene reservas activas salta la excepción
+
+![image](https://github.com/user-attachments/assets/4cf5c3a0-cdcf-40f1-8023-d407ddb537b9)
 
 
   * GET: findFlightById
