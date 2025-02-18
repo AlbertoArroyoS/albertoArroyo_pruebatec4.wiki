@@ -1,6 +1,8 @@
 - **Obtener todos los hoteles**
-  
+
+```bash  
 http://localhost:8080/agency/hotels
+```
 
 No requiere autenticación.
 
