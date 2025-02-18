@@ -1,5 +1,7 @@
 - **Obtener todos los hoteles**
 
+Método **GET**
+
 ```bash  
 http://localhost:8080/agency/hotels
 ```
